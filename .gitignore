@@ -1,0 +1,25 @@
+# Data & Results
+data/
+archive/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model Checkpoints
+checkpoints/
+outputs/
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
